@@ -127,7 +127,7 @@ const PRODUTOS = [
         preco: "R$ 139,90", antigo: "", desconto: "",
         nota: "nota 4,8 • 183.406 avaliações • +500 mil vendidos • frete grátis acima de R$ 19",
         flag: "Mais vendido",
-        img: "",
+        img: "ventilador-mondial-30cm-foto.jpg",
         link: "https://meli.la/1dTxesN"  },
         {
     loja: "amazon",
@@ -353,7 +353,7 @@ function render(filtro){
   if(!itens.length){ list.innerHTML = '<div class="empty">Nenhuma oferta aqui ainda. Volte em breve!</div>'; return; }
   list.innerHTML = itens.map(p => {
     const pronto = p.link && !p.link.startsWith("COLE_");
-    const img = IMAGES[p.img] || "";
+    const img = IMAGES[p.img] || p.img || "";
     return `
     <article class="card">
       <div class="pic">
